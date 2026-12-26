@@ -2,9 +2,7 @@
 
 This light theme pairs the Solarized Light palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Armillary, Wadi, Brine, Zellige](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Armillary, Wadi, Brine, Zellige](screenshots/gallery.webp)
 
 ## Install
 
